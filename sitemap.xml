@@ -117,7 +117,6 @@
   <url><loc>https://lanternrooms.org/meetings/ipswich/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/cambridge/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/taunton/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/bradford/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/dudley/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/hebden-bridge/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/halifax/</loc></url>
@@ -173,6 +172,7 @@
   <url><loc>https://lanternrooms.org/meetings/cardiff/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/brierly-hill/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/dunfermline/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/bradford/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/grays/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/solihull/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/margate/</loc></url>
@@ -957,8 +957,8 @@
   <url><loc>https://lanternrooms.org/meetings/yankalilla-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/belconnen-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/curtin-australia/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/warwick-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/gloucester-australia/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/warwick-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/unley-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/broadbeach-waters-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/cromer-australia/</loc></url>
@@ -972,6 +972,7 @@
   <url><loc>https://lanternrooms.org/meetings/glenroy-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/st-marys-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/dalby-australia/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/baulkham-hills-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/brighton-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/karratha-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/williamstown-australia/</loc></url>
@@ -979,7 +980,6 @@
   <url><loc>https://lanternrooms.org/meetings/caringbah-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/kings-langley-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/little-mountain-australia/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/baulkham-hills-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/rowville-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/wagaman-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/kyabram-australia/</loc></url>
