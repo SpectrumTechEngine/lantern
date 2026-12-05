@@ -124,13 +124,13 @@
   <url><loc>https://lanternrooms.org/meetings/blackburn/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/glasgow/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/havant/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/stratford-upon-avon/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/boston/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/lewes/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/newcastle-upon-tyne/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/gloucester/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/bangor/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/loughborough/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/falmouth/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/gibraltar/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/paisley/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/exeter/</loc></url>
@@ -213,16 +213,18 @@
   <url><loc>https://lanternrooms.org/meetings/newcastle-under-lyme/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/rochdale/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/bathgate/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/falmouth/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/forfar/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/clacton-on-sea/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/bromley/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/bury/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/cheltenham/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/wakefield/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/bromley/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/huntingdon/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/worcester/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/polbeth/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/tamworth/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/harrogate/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/castle-cary/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/pontypridd/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/perth/</loc></url>
@@ -516,6 +518,7 @@
   <url><loc>https://lanternrooms.org/meetings/sunbury-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/sydenham-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/terrigal-australia/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/toowoomba-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/tuncurry-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/unanderra-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/warners-bay-australia/</loc></url>
@@ -696,7 +699,6 @@
   <url><loc>https://lanternrooms.org/meetings/redfern-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/san-remo-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/sutherland-australia/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/toowoomba-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/warragul-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/warrnambool-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/werribee-australia/</loc></url>
@@ -762,6 +764,7 @@
   <url><loc>https://lanternrooms.org/meetings/whanganui-new-zealand/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/te-awamutu-new-zealand/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/queenstown-new-zealand/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/trento-new-zealand/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/gisborne-new-zealand/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/new-plymouth-new-zealand/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/takaka-new-zealand/</loc></url>
@@ -782,7 +785,6 @@
   <url><loc>https://lanternrooms.org/meetings/masterton-new-zealand/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/taupo-new-zealand/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/whangarei-new-zealand/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/digos-city-new-zealand/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/taumarunui-new-zealand/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/rotorua-new-zealand/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/warkworth-new-zealand/</loc></url>
@@ -797,7 +799,6 @@
   <url><loc>https://lanternrooms.org/meetings/kerikeri-new-zealand/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/kaitaia-new-zealand/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/mosgiel-new-zealand/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/maramag-new-zealand/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/wanaka-new-zealand/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/carterton-new-zealand/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/hastings-new-zealand/</loc></url>
