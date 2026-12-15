@@ -16,10 +16,10 @@
   <url><loc>https://lanternrooms.org/meetings/dublin/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/cork/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/drogheda/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/enniscorthy/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/jobstown/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/newry/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/bawnogue/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/enniscorthy/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/tymon-north/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/arklow/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/wexford-town/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/cavan-town/</loc></url>
@@ -51,11 +51,12 @@
   <url><loc>https://lanternrooms.org/meetings/mallow/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/bray/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/kilshanny/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/tymon-north/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/enfield/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/portarlington/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/askea/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/listowel/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/stillorgan/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/jobstown/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/cootehill/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/fethard/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/letterkenny/</loc></url>
@@ -364,6 +365,7 @@
   <url><loc>https://lanternrooms.org/meetings/peace-river-canada/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/steinbach-canada/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/kincardine-canada/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/gabriola-canada/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/beamsville-canada/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/inuvik-canada/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/red-deer-canada/</loc></url>
@@ -510,6 +512,7 @@
   <url><loc>https://lanternrooms.org/meetings/nimbin-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/north-curl-curl-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/northcote-australia/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/nowra-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/ringwood-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/rosebud-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/saint-kilda-east-australia/</loc></url>
@@ -520,11 +523,9 @@
   <url><loc>https://lanternrooms.org/meetings/sunbury-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/terrigal-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/toowoomba-australia/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/tuncurry-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/unanderra-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/warners-bay-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/west-kempsey-australia/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/west-nowra-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/bangalow-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/bega-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/belgrave-australia/</loc></url>
@@ -571,7 +572,6 @@
   <url><loc>https://lanternrooms.org/meetings/north-mackay-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/north-perth-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/northbridge-australia/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/nowra-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/pakenham-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/port-hedland-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/port-macquarie-australia/</loc></url>
@@ -660,7 +660,6 @@
   <url><loc>https://lanternrooms.org/meetings/kooringal-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/liverpool-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/long-jetty-australia/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/moss-vale-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/north-adelaide-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/north-beach-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/nyngan-australia/</loc></url>
@@ -708,6 +707,7 @@
   <url><loc>https://lanternrooms.org/meetings/albury-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/alexandra-hills-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/ashfield-australia/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/beaconsfield-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/beenleigh-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/broken-hill-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/carlton-australia/</loc></url>
@@ -722,7 +722,7 @@
   <url><loc>https://lanternrooms.org/meetings/jimboomba-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/kyneton-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/lennox-head-australia/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/north-sydney-australia/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/neutral-bay-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/orange-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/payneham-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/portland-australia/</loc></url>
@@ -730,7 +730,6 @@
   <url><loc>https://lanternrooms.org/meetings/the-entrance-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/wentworthville-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/altona-australia/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/beaconsfield-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/bellingen-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/blacktown-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/boronia-australia/</loc></url>
@@ -918,7 +917,6 @@
   <url><loc>https://lanternrooms.org/meetings/mooroopna-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/urunga-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/tamborine-mountain-australia/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/neutral-bay-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/sawtell-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/heatley-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/chelsea-australia/</loc></url>
