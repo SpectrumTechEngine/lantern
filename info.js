@@ -80,6 +80,13 @@ const L = {
   naCA: ["Narcotics Anonymous Canada", "Canada", "https://canaacna.org/"],
   naAU: ["Narcotics Anonymous Australia", "Australia", "https://www.na.org.au/multi/meetings/"],
   naNZ: ["Narcotics Anonymous Aotearoa New Zealand", "New Zealand", "https://www.nzna.org/meetings/"],
+  // Australia, New Zealand: sex and relationships (added 21 Dec 2026, links checked that day)
+  codaAU: ["Co-Dependents Anonymous Australia", "Relationships · Australia, plus online", "https://www.codependentsanonymous.org.au/our-meetings"],
+  codaNZ: ["Co-Dependents Anonymous Aotearoa New Zealand", "Relationships · New Zealand, plus online", "https://www.codependentsanonymousnz.org/meetings/meetings"],
+  saAU: ["Sexaholics Anonymous Australia", "Australia", "https://saoz.net/meetings/"],
+  saNZ: ["Sexaholics Anonymous New Zealand", "New Zealand", "https://sa.org.nz/local-meetings"],
+  saaWorld: ["Sex Addicts Anonymous: find a meeting", "Worldwide, including Australia and New Zealand", "https://www.saa-meetings.org/"],
+  slaaWorld: ["Sex and Love Addicts Anonymous: find a meeting", "Worldwide, including Australia and New Zealand", "https://slaafws.org/meetings"],
 };
 // Countries outside Ireland and the UK (m.k on a meeting). No k = Ireland and the UK.
 const COUNTRY = { ca: "Canada", au: "Australia", nz: "New Zealand" };
@@ -158,7 +165,7 @@ const CATS = {
   food:    { e: "🍎", t: "Food and eating", f: [], intro: "For any struggle with food or eating, including eating disorders like anorexia, bulimia and binge eating. Bodywhys (Ireland) and Beat (UK) run free support groups and helplines, for you or someone you love.",
              links: ["bodywhys", "beat", "eda", "oaIE", "oaGB"], help: ["bodywhys", "beatNI", "beat", "beatSC", "beatWA", "samaritans"] },
   sex:     { e: "💞", t: "Sex and relationships", f: ["slaa", "coda"], intro: "Groups for sex, love, porn and relationship patterns that have become painful.",
-             links: ["slaa", "saa", "sa", "paa", "laa", "coda"], help: ["samaritans", "lifeline"] },
+             links: ["slaa", "saa", "sa", "paa", "laa", "coda", "codaAU", "codaNZ", "saAU", "saNZ", "saaWorld", "slaaWorld"], help: ["samaritans", "lifeline"] },
   smoking: { e: "🚭", t: "Smoking and vaping", f: [], intro: "Free stop-smoking services give you one-to-one support to quit, and Nicotine Anonymous runs meetings online, by phone and in person.",
              links: ["hseQuit", "quitNI", "nhsQuit", "quitScot", "quitWales", "nicA"], help: ["quitIE", "smokefree", "quitSC", "quitWA", "samaritans"] },
   gaming:  { e: "🎮", t: "Gaming and screens", f: [], intro: "For when gaming, your phone, social media or the internet has taken over. These groups meet online, with some local groups too.",
