@@ -39,9 +39,9 @@
   <url><loc>https://lanternrooms.org/meetings/enniskillen/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/coalisland/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/sligo/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/dun-laoghaire/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/carrick-on-suir/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/midleton/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/dun-laoghaire/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/navan/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/portlaoise/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/ennis/</loc></url>
@@ -51,6 +51,7 @@
   <url><loc>https://lanternrooms.org/meetings/mallow/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/bray/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/kilshanny/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/tullow/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/enfield/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/portarlington/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/askea/</loc></url>
@@ -72,7 +73,6 @@
   <url><loc>https://lanternrooms.org/meetings/edinburgh/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/bristol/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/brighton/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/york/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/swindon/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/bognor-regis/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/dorchester/</loc></url>
@@ -84,13 +84,11 @@
   <url><loc>https://lanternrooms.org/meetings/manchester/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/chichester/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/slough/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/scarborough/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/derby/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/oldham/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/plymouth/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/northampton/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/oxford/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/yeovil/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/portsmouth/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/chester/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/basildon/</loc></url>
@@ -104,7 +102,6 @@
   <url><loc>https://lanternrooms.org/meetings/hull/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/shrewsbury/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/cannock/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/birkenhead/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/lichfield/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/carlisle/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/wolverhampton/</loc></url>
@@ -125,6 +122,7 @@
   <url><loc>https://lanternrooms.org/meetings/stratford-upon-avon/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/boston/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/lewes/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/birkenhead/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/newcastle-upon-tyne/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/gloucester/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/bangor/</loc></url>
@@ -147,7 +145,6 @@
   <url><loc>https://lanternrooms.org/meetings/chorley/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/warrington/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/stockport/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/banbury/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/stoke-on-trent/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/haywards-heath/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/seaham/</loc></url>
@@ -201,6 +198,7 @@
   <url><loc>https://lanternrooms.org/meetings/tunbridge-wells/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/wigan/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/chigwell/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/yeovil/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/sevenoaks/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/dalkeith/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/bideford/</loc></url>
@@ -208,7 +206,6 @@
   <url><loc>https://lanternrooms.org/meetings/lincoln/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/brixton/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/chippenham/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/newcastle-under-lyme/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/rochdale/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/bathgate/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/falmouth/</loc></url>
@@ -228,6 +225,7 @@
   <url><loc>https://lanternrooms.org/meetings/castle-cary/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/pontypridd/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/perth/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/banbury/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/wrexham/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/barnstaple/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/consett/</loc></url>
@@ -245,6 +243,9 @@
   <url><loc>https://lanternrooms.org/meetings/peterborough/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/inverness/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/maesteg/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/newcastle-under-lyme/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/scarborough/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/york/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/surrey-canada/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/gibsons-canada/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/nanaimo-canada/</loc></url>
@@ -991,7 +992,6 @@
   <url><loc>https://lanternrooms.org/meetings/castle-hill-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/exeter-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/queanbeyan-australia/</loc></url>
-  <url><loc>https://lanternrooms.org/meetings/kensington-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/highett-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/toowong-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/east-geelong-australia/</loc></url>
@@ -1006,6 +1006,7 @@
   <url><loc>https://lanternrooms.org/meetings/heidelberg-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/wanneroo-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/port-noarlunga-australia/</loc></url>
+  <url><loc>https://lanternrooms.org/meetings/kensington-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/fitzroy-north-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/woodridge-australia/</loc></url>
   <url><loc>https://lanternrooms.org/meetings/wanniassa-australia/</loc></url>
